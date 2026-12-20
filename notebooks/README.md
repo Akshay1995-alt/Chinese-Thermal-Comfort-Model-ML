@@ -9,8 +9,8 @@ We follow [DAYWISE_PLAN.md](../DAYWISE_PLAN.md). Run the notebooks **in order**;
 | `day_03_data_cleaning.ipynb` | Data cleaning: typos, age ranges, range checks, MRT flag | interim file | `data/processed/day03_clean.csv` |
 | `day_04_exploratory_data_analysis.ipynb` | EDA: target, missing values, Ta vs MRT, context | clean file | figures in `reports/figures/` |
 | `day_05_quality_classifier.ipynb` | Model 1: predict data-quality class I / II / III | clean file | figures |
-| `day_06_base_model.ipynb` | Model 2: LightGBM for thermal sensation + baselines | clean file | figures |
-| `day_07_missing_data_policies.ipynb` | Model 3: policies A / B / C, cross-validated RMSE | clean file | figures |
+| `day_06_base_model.ipynb` | Model 2: LightGBM for thermal sensation vs baselines (mean, raw and calibrated PMV, linear regression) | clean file | figures |
+| `day_07_missing_data_policies.ipynb` | Model 3: policies A / B / C, RMSE on random folds and on held-out contributors | clean file | figures |
 | `day_08_sensitivity_analysis.ipynb` | Sensitivity analysis and Ta:MRT ratio | clean file | figures |
 | `day_09_results_evaluation.ipynb` | Result evaluation: comparison with the paper | `reports/*.csv` | figures |
 

@@ -47,13 +47,13 @@ Each day is one notebook in `notebooks/`. Run them in order.
 
 ### Day 6: Base Model for Thermal Sensation
 - **Notebook:** `notebooks/day_06_base_model.ipynb`
-- **ML Concept:** Train / test split, baselines, LightGBM, RMSE / MAE / R2, feature importance.
+- **ML Concept:** Train / test split, baselines (mean, PMV raw and calibrated, linear regression), LightGBM, RMSE / MAE / R2, feature importance.
 - **Deliverable:** LightGBM model that beats the baselines.
 
 ### Day 7: Missing-Data Policies A / B / C
 - **Notebook:** `notebooks/day_07_missing_data_policies.ipynb`
-- **ML Concept:** Imputation vs native missing-value handling vs complete cases, 5-fold cross-validation.
-- **Deliverable:** RMSE table for the three policies.
+- **ML Concept:** Imputation vs native missing-value handling vs complete cases, 5-fold cross-validation, and a group split (hold out whole contributors) to avoid optimistic results.
+- **Deliverable:** RMSE table for the three policies on random folds and on unseen contributors.
 
 ---
 

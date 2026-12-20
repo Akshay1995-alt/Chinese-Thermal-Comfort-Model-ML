@@ -25,7 +25,10 @@ def prepare(df: pd.DataFrame, policy: str):
 
     data = df.copy()
     data["quality_class"] = data["quality_class"].map({0: "Class I", 1: "Class II", 2: "Class III"})
-    categories = {c: sorted(data[c].dropna().astype(str).unique()) for c in CATEGORICAL_FEATURES}
+    categories = {c: set(data[c].dropna().astype(str)) for c in CATEGORICAL_FEATURES}
+    if "gender" in categories:
+        categories["gender"].add(DEMOGRAPHIC_DEFAULTS["gender"])   # policy A may add this value
+    categories = {c: sorted(values) for c, values in categories.items()}
 
     if policy == "A":
         for col, value in DEMOGRAPHIC_DEFAULTS.items():
