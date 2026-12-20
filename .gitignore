@@ -1,0 +1,27 @@
+# Python / Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files (keep .gitkeep, ignore large CSVs)
+data/raw/*.csv
+data/interim/*.csv
+data/processed/*.csv
+
+# Trained model binaries
+models/*.pkl
+models/*.joblib
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Paper PDF (open access, link the DOI instead of redistributing)
+docs/*.pdf

@@ -1,0 +1,7 @@
+{
+  "n_rows": 41977,
+  "best_cv_model": "LightGBM",
+  "holdout_accuracy": 0.9971414959504526,
+  "holdout_macro_f1": 0.9968555980743602,
+  "contributor_holdout_mean_macro_f1": 0.6993847411518883
+}
